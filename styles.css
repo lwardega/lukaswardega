@@ -214,6 +214,17 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 }
 .hero-photo .status .clock { color: var(--inv-muted); }
 .hero-photo .dot { background: var(--accent-fg); }
+.hero-media { position: relative; display: flex; flex-direction: column; }
+.hero-media .hero-photo { flex: 1 1 auto; }
+.photo-credit { position: absolute; top: 100%; inset-inline-end: 0; padding-top: .55rem; font-size: 11px; color: var(--muted); }
+.photo-credit a { color: var(--fg); text-underline-offset: .2em; text-decoration-color: var(--faint); transition: color var(--dur) var(--ease), text-decoration-color var(--dur) var(--ease); }
+.photo-credit a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.contact-photo .photo-credit {
+  top: auto; bottom: 0; inset-inline: 0; margin: 0; padding: 2.5rem 1rem .9rem; text-align: right;
+  color: var(--inv-muted); background: linear-gradient(to top, rgba(0, 0, 0, .45), transparent);
+}
+.contact-photo .photo-credit a { color: var(--accent-fg); text-decoration-color: var(--inv-line); }
+.contact-photo .photo-credit a:hover { color: var(--accent-fg); text-decoration-color: var(--accent-fg); }
 
 .hero-lead {
   font-size: clamp(1.125rem, 1.6vw, 1.5rem); line-height: 1.35; letter-spacing: -.01em;
